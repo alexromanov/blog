@@ -146,15 +146,16 @@ This certification is for people who are constantly architecting and assessing s
 
 Topics you can expect at the exam:
 
-| Topic | Weight |
-| - | - |
-| Integration | 19% |
-| Solution design and architecture | 17% |
-| Evaluation, testing, and optimization | 16% |
-| Governance, safety, and risk management | 14% |
-| Stakeholder communication and lifecycle management | 14% |
-| Claude models, prompting, and context engineering | 13% |
-| Developer productivity and operational enablement | 7% |
+| Topic                                              | Weight |
+| -------------------------------------------------- | ------ |
+| Integration                                        | 19%    |
+| Solution design and architecture                   | 17%    |
+| Evaluation, testing, and optimization              | 16%    |
+| Governance, safety, and risk management            | 14%    |
+| Stakeholder communication and lifecycle management | 14%    |
+| Claude models, prompting, and context engineering  | 13%    |
+| Developer productivity and operational enablement  | 7%     |
+|                                                    |        |
 
 ## Are Claude certifications worth it?
 
